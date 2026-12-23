@@ -1,28 +1,13 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Memory Game</title>
-
-    <link rel="stylesheet" href="./css/game.css" />
+    <meta name="theme-color" content="#f4f1f8" />
+    <title>Play Memory Game</title>
   </head>
-
-  <body>
-    <div class="cards"></div>
-
-    <div class="buttons">
-      <button id="reset-btn">Reset Game</button>
-      <p id="timer">00:00:00</p>
-    </div>
-
-    <div class="modal" id="modal">
-      <div class="modal-container">
-          <h3 class="modal-title" id="modal-title">You win!</h3>
-          <button type="button" class="button" id="play-again">Play Again</button>
-      </div>
-  </div>
-  
-    <script src="./js/index.js"></script>
+  <body data-page="game">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>
