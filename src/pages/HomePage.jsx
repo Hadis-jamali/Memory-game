@@ -1,3 +1,5 @@
+import "../../css/index.css";
+
 export default function HomePage() {
   return (
     <main className="container">

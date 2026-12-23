@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from "react";
+import "../../css/game.css";
 import backImage from "../../images/back-pic.jpg";
 import cardImage1 from "../../images/front-pic1.jpg";
 import cardImage2 from "../../images/front-pic2.jpg";
