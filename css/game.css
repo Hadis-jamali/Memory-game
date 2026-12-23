@@ -121,7 +121,7 @@ body {
 }
 
 .flip-card {
-  animation: card-flip 280ms ease-out;
+  animation: card-flip 600ms ease-out;
 }
 
 .card:not(.flip-card):hover .card-img {

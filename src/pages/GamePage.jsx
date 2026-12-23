@@ -162,7 +162,7 @@ export default function GamePage() {
       setRevealedIds([]);
       setBoardLocked(false);
       mismatchTimeoutRef.current = null;
-    }, 700);
+    }, 1200);
   }
 
   return (
