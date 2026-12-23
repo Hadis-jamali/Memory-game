@@ -1,5 +1,5 @@
 
-It's a Responsive Memory game with Javascript 
+It's a Responsive Memory game  
 
 Demo: https://emoji-memorygame.netlify.app
 
